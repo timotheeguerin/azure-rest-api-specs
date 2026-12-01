@@ -1,4 +1,4 @@
-// Demo commit 1
+// Demo commit 2
 import "@typespec/http";
 import "@typespec/rest";
 import "@typespec/versioning";
